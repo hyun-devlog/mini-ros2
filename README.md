@@ -108,6 +108,11 @@ cmake/MiniRos2Module.cmake에 정의된 모듈 등록 함수를 통해 CMake 구
 | `launch/` | L5 | 다중 노드 실행 및 프로세스 종료 관리 |
 | `cmake/` | - | 모듈 등록 및 계층 간 의존성 검증 |
 
+### Module Layers
+
+![Module Layers](media/mini_ros2_module_layers.png)
+
+
 ### Module Structure
 
 각 모듈은 디렉터리 구조를 따르며, 공개 인터페이스와 내부 구현, 테스트 코드를 분리하여 관리합니다.
