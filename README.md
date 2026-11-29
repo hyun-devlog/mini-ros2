@@ -30,7 +30,7 @@ ROS 2는 분산 시스템을 구성하는 데 필요한 다양한 기능을 추�
 실제 ROS 2는 사용자 API부터 네트워크 통신까지 각 계층의 역할을 분리하고, 미들웨어 추상화를 통해 다양한 DDS 구현체를 지원합니다.
 
 <p align="center">
-  <img src="media/ros2_architecture.png" alt="ROS 2 Architecture" width="400">
+  <img src="media/ros2_architecture.png" alt="ROS 2 Architecture" width="200">
 </p>
 
 ### mini-ros2 Architecture
