@@ -84,7 +84,7 @@ Discovery는 중앙 서버 관리 없이 각 Participant가 네트워크 내의 
 
 각 Participant는 멀티캐스트를 통해 자신의 정보를 전달하며, 수신한 정보를 기반으로 네트워크 그래프를 구성하고 갱신합니다.
 
-![Discovery]()../media/discovery.png)
+![Discovery](../media/discovery.png)
 
 Discovery의 동작은 다음과 같습니다.
 - 각 Participant는 자신의 참여자 정보와 엔드포인트 목록을 포함한 ANNOUNCE 패킷을 주기적으로 전송합니다.
