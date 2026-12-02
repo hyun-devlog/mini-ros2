@@ -1,16 +1,16 @@
-# --- 빌드 결과물 ---
-build/                   # cmake -B build 로 만든 폴더 (자동 생성, 언제든 다시 만들 수 있음)
-cmake-build-*/           # CLion 이 기본으로 만드는 빌드 폴더
+# 빌드 결과물
+build/
+cmake-build-*/
 
-# --- 편집기 / 코드 분석 도구 ---
-compile_commands.json    # clangd 용으로 루트에 링크해 둔 경우 (원본은 build/ 안에 있음)
-.cache/                  # clangd 가 만드는 인덱스 캐시
-.idea/                   # CLion 프로젝트 설정
-.vscode/                 # VS Code 개인 설정
+# 편집기 / 코드 분석 도구
+compile_commands.json
+.cache/
+.idea/
+.vscode/
 
-# --- Python (1-3 단계의 msggen.py 실행 시 생김) ---
+# Python (msggen.py 실행 시 생성)
 __pycache__/
 *.pyc
 
-# --- macOS ---
+# macOS
 .DS_Store
