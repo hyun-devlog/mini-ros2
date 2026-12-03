@@ -58,8 +58,8 @@ class Field:
         self.default = default  # 기본값 문자열 또는 None
 
 class Constant:
-    def __init__(self, pkg, name, path):
-        self.pkg, self.name, self.path = pkg, name, path
+    def __init__(self, base, name, value):
+        self.base, self.name, self.value = base, name, value
         self.fields = []
         self.constants = []
 
